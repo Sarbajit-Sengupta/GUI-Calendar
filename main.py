@@ -14,7 +14,7 @@ def showCalender():
         return
     gui = Toplevel(new)
     gui.config(background='grey')
-    gui.title("Calender for the year")
+    gui.title("Calendar for the year")
     gui.geometry("550x600")
     gui_content= calendar.calendar(year)
     calYear = Label(gui, text= gui_content, font= "Consolas 10 bold")
@@ -23,12 +23,12 @@ def showCalender():
 if __name__=='__main__':
     new = Tk()
     new.config(background='grey')
-    new.title("Calender")
+    new.title("Calendar")
     new.geometry("250x140")
-    cal = Label(new, text="Calender",bg='grey',font=("times", 28, "bold"))
+    cal = Label(new, text="Calendar",bg='grey',font=("times", 28, "bold"))
     year = Label(new, text="Enter year", bg='dark grey')
     year_field=Entry(new)
-    button = Button(new, text='Show Calender',
+    button = Button(new, text='Show Calendar',
 fg='Black',bg='Blue',command=showCalender)
 
     #putting widgets in position
